@@ -18,6 +18,7 @@ Screens 720p → 8K and any aspect ratio; resolution bar; picture quality; analo
 02:05:00 time format and seconds effects; font colour; solid animated menu buttons; tidier header;
 long descriptions under the preview; Share TV Home over Wi-Fi; PC setup kit; 32-bit APK at 8.2 MB.
 Details, code, diagram and test results: [changes/2026-12-19-v1.4.md](changes/2026-12-19-v1.4.md).
+Setup guide added: [SETUP.md](../SETUP.md).
 
 ## 1.2 (2026-12-19) — built and installed on the TV
 

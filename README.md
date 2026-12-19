@@ -79,6 +79,8 @@ dotnet build -c Release -p:AndroidSdkDirectory="C:\Program Files (x86)\Android\a
 Tests on a real TV: `tests/test-full.ps1` (navigation, jank, Customize, clock, resolution bar, apps
 open and return Home, crash log) and `tests/test-screens.ps1` (screen sizes).
 
+Setup, sharing, cleanup and troubleshooting: **[SETUP.md](SETUP.md)**
+
 More: [project summary](docs/PROJECT-SUMMARY.md) · [API usage](docs/API.md) · [changelog](docs/CHANGELOG.md) · [v1.4 change notes](docs/changes/2026-12-19-v1.4.md)
 
 ## Security
