@@ -1,0 +1,10 @@
+Copyright (c) 2026 Rakesh Kumar <rakkarajput@gmail.com>. All rights reserved.
+
+This software and its source code are proprietary. No rights to use, copy, modify, merge, publish,
+distribute, sublicense or sell copies of it are granted to anyone without the prior written permission
+of the copyright holder.
+
+Third-party components keep their own licenses:
+- Fonts in src/Assets/fonts (Neonderthaw, Monoton, Pacifico, Bebas Neue, Orbitron, Righteous):
+  SIL Open Font License 1.1 — see src/Assets/fonts/OFL.txt.
+- Android platform-tools, downloaded by the setup kit from Google: Google's own terms.

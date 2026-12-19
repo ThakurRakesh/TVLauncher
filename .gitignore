@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+.vs/
+tests/out/
+tools/setup-kit/platform-tools/
+tools/setup-kit/original-home.txt
