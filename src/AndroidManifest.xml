@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.INTERNET" />  <!-- weather panel only -->
+  <uses-feature android:name="android.software.leanback" android:required="false" />
+  <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.HOME" />
+    </intent>
+    <intent><action android:name="android.settings.HOME_SETTINGS" /></intent>
+    <intent><action android:name="android.settings.MANAGE_DEFAULT_APPS_SETTINGS" /></intent>
+    <package android:name="com.google.android.tvlauncher" />
+    <package android:name="com.google.android.apps.mediashell" />
+    <package android:name="com.realtek.tv" />
+  </queries>
+  <application android:label="TV Home" android:icon="@drawable/icon" android:banner="@drawable/banner"
+               android:allowBackup="false" android:hardwareAccelerated="true" />
+</manifest>
