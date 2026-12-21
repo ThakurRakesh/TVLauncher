@@ -99,3 +99,8 @@ More: [project summary](docs/PROJECT-SUMMARY.md) · [API usage](docs/API.md) · 
 Proprietary. Copyright (c) 2026 Rakesh Kumar <rakkarajput@gmail.com>. All rights reserved. No rights
 are granted to anyone else without written permission. Third-party components keep their own licenses
 (fonts: SIL Open Font License). See [LICENSE](LICENSE).
+
+
+## Developer Docs
+
+Read [developer/README.md](developer/README.md) for the workflow, coding standards, OOP, SOLID, DSA, memory management, security, design patterns, architecture, and the workflow for each feature. All files use ASD-STE100 Simplified Technical English.
