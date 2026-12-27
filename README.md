@@ -76,6 +76,19 @@ dotnet build -c Release -p:AndroidSdkDirectory="C:\Program Files (x86)\Android\a
 # 32-bit only (smaller):  add  -p:RuntimeIdentifiers=android-arm
 ```
 
+**With Docker** (no Android SDK on your PC needed; the image installs .NET 11, the Android workload,
+the Android SDK and JDK 21):
+
+```bash
+docker build --target apk --output type=local,dest=out .   # builds both APKs, runs the APK checks, copies them to ./out
+docker compose run --rm build                              # same, through compose
+```
+
+Every Docker build runs `tests/apk-check.sh` on both APKs (package, version, minSdk, Home and Android TV
+launcher entries, permissions, fonts, 32/64-bit code, size limits, signature) and fails if any check fails.
+To sign with your own key so the APK updates the copy already on the TV, add
+`--secret id=keystore,src="<path to debug.keystore>"` (see [SETUP.md](SETUP.md#6-build-from-source)).
+
 Tests on a real TV: `tests/test-full.ps1` (navigation, jank, Customize, clock, resolution bar, apps
 open and return Home, crash log) and `tests/test-screens.ps1` (screen sizes).
 

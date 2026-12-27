@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+.git/
+out/
+downloads/
+docs/
+developer/
+tools/
+*.md
+!tests/apk-check.sh

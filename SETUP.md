@@ -112,6 +112,31 @@ adb install -r bin\Release\net11.0-android\com.rakesh.tvlauncher-Signed.apk
 Updates must be signed with the same key as the installed copy. A build signed on another PC has to be
 installed after uninstalling the old one, which resets TV Home's settings.
 
+### Build with Docker
+
+Docker Desktop is enough; the image brings its own .NET 11 SDK, Android workload, Android SDK and JDK 21.
+
+```powershell
+docker build --target apk --output type=local,dest=out .
+# or
+docker compose run --rm build
+```
+
+Both APKs land in `out\` (`TVHome-universal.apk`, `TVHome-arm32.apk`). The build stops if any APK check in
+`tests/apk-check.sh` fails. The first build downloads about 3 GB and takes several minutes; later builds
+reuse the cached toolchain.
+
+**Signing.** A Docker build makes its own signing key, so Android refuses it as an update to a copy you
+built on your PC. To use your PC's key, pass it as a build secret (it is not stored in the image):
+
+```powershell
+docker build --target apk --output type=local,dest=out `
+  --secret id=keystore,src="$env:LOCALAPPDATA\Xamarin\Mono for Android\debug.keystore" .
+```
+
+**Behind a company proxy** that inspects HTTPS, also pass its certificate: `--secret id=ca,src=proxy-ca.crt`,
+plus `--build-arg HTTPS_PROXY=http://proxy:port`.
+
 ## 7. Test on a real TV
 
 ```powershell

@@ -12,6 +12,13 @@ flowchart LR
 ```
 
 
+
+## Docker build (2026-12-27)
+
+Build both APKs with only Docker: `docker build --target apk --output type=local,dest=out .` or
+`docker compose run --rm build`. Every build runs `tests/apk-check.sh` (26 checks). Details:
+[changes/2026-12-27-docker.md](changes/2026-12-27-docker.md).
+
 ## 1.4 (2026-12-19)
 
 Screens 720p → 8K and any aspect ratio; resolution bar; picture quality; analog clock with 4 dials;

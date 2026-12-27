@@ -1,0 +1,11 @@
+# TV Home build and test with Docker Compose.
+#   docker compose run --rm build    # builds, runs the APK checks, copies the APKs to ./out
+services:
+  build:
+    build:
+      context: .
+      target: test
+    image: tvhome-build:1.4
+    volumes:
+      - ./out:/host-out
+    command: ["sh", "-c", "cp /out/*.apk /host-out/ && ls -l /host-out"]
