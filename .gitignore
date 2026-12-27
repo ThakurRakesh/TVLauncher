@@ -5,3 +5,4 @@ obj/
 tests/out/
 tools/setup-kit/platform-tools/
 tools/setup-kit/original-home.txt
+out/
