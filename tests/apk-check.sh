@@ -15,7 +15,7 @@ for apk in "$OUT/TVHome-universal.apk" "$OUT/TVHome-arm32.apk"; do
   manifest=$("$AAPT2" dump xmltree --file AndroidManifest.xml "$apk" 2>/dev/null)
   files=$(unzip -Z1 "$apk")
   check "package is com.rakesh.tvlauncher"        'grep -q "package: name='"'"'com.rakesh.tvlauncher'"'"'" <<<"$badging"'
-  check "version 1.4 (code 4)"                    'grep -q "versionCode='"'"'4'"'"'.*versionName='"'"'1.4'"'"'" <<<"$badging"'
+  check "version 1.4.1 (code 5)"                'grep -q "versionCode='"'"'5'"'"'.*versionName='"'"'1.4.1'"'"'" <<<"$badging"'
   check "minSdk 26 (Android 8.0)"                 'grep -q "minSdkVersion:'"'"'26'"'"'" <<<"$badging"'
   check "INTERNET permission (weather, sharing)"  'grep -q "uses-permission: name='"'"'android.permission.INTERNET'"'"'" <<<"$badging"'
   check "HOME category (can be the Home screen)"  'grep -q "android.intent.category.HOME" <<<"$manifest"'

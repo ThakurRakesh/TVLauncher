@@ -13,6 +13,12 @@ flowchart LR
 
 
 
+## 1.4.1: copyright notice (2026-12-29)
+
+First launch shows a copyright notice over Home with Accept and Exit (D-pad reachable, Back stays, shown once per notice
+version). Exit hands the choice of Home screen to the system. New xUnit project `tests/TVHome.Tests`; the APK check now
+expects version 1.4.1 (code 5). Details: [changes/2026-12-29-v1.4.1-copyright.md](changes/2026-12-29-v1.4.1-copyright.md).
+
 ## Docker build (2026-12-27)
 
 Build both APKs with only Docker: `docker build --target apk --output type=local,dest=out .` or
