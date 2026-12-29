@@ -8,6 +8,10 @@ scales to any TV from 720p to 8K.
 
 ![Analog + digital clock](docs/images/home-analog-clock.png)
 
+## What's new
+
+- **1.4.1 (2026-12-29):** a **Copyright** notice over Home on first launch, with **Accept** and **Exit**. It shows once (again only if the notice changes); the remote's D-pad moves between the notice, Accept and Exit, and Back stays on it. Accept saves with a spinner and then shows the welcome prompt; Exit opens the list of Home apps (or the Home settings) so the TV is never left without a Home screen. Unit tests in `tests/TVHome.Tests`. [Change notes](docs/changes/2026-12-29-v1.4.1-copyright.md)
+
 ## Install
 
 | File | For |

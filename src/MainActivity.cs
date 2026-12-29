@@ -29,7 +29,7 @@ sealed record RowDef(string Id, string Title, int W, int H, string[] DefaultOrde
                                  ConfigChanges.ScreenLayout | ConfigChanges.Density)]
 [IntentFilter(new[] { Intent.ActionMain }, Categories = new[] { Intent.CategoryHome, Intent.CategoryDefault })]
 [IntentFilter(new[] { Intent.ActionMain }, Categories = new[] { "android.intent.category.LEANBACK_LAUNCHER" })]
-public class MainActivity : Activity
+public partial class MainActivity : Activity
 {
     const string Tag = "TvHome", PlusId = "+", LiveTv = "com.realtek.tv";
     const string StockHome = "com.google.android.tvlauncher";
@@ -126,6 +126,7 @@ public class MainActivity : Activity
         _root.ViewTreeObserver!.GlobalFocusChange += (_, e) => OnFocusMoved(e.NewFocus);
         ApplyColors(Theme);
         LoadAsync();
+        ShowCopyrightIfNeeded();   // first launch: the copyright notice covers Home until Accept
 
         _receiver = new PackageReceiver(() => RunOnUiThread(LoadAsync));
         var filter = new IntentFilter();
@@ -399,6 +400,7 @@ public class MainActivity : Activity
     /// <summary>First run on a new TV: offer to make TV Home the Home screen.</summary>
     void WelcomeOnce()
     {
+        if (_copyright != null) return;   // the welcome prompt waits until the copyright notice is accepted
         var p = HomePrefs.Get(this);
         if (p.GetBoolean("welcomed", false)) return;
         p.Edit()!.PutBoolean("welcomed", true)!.Apply();

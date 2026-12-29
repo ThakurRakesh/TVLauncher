@@ -9,8 +9,8 @@
     <RootNamespace>RakeshTvLauncher</RootNamespace>
     <ApplicationId>com.rakesh.tvlauncher</ApplicationId>
     <ApplicationTitle>TV Home</ApplicationTitle>
-    <ApplicationVersion>4</ApplicationVersion>
-    <ApplicationDisplayVersion>1.4</ApplicationDisplayVersion>
+    <ApplicationVersion>5</ApplicationVersion>
+    <ApplicationDisplayVersion>1.4.1</ApplicationDisplayVersion>
     <RuntimeIdentifiers>android-arm;android-arm64</RuntimeIdentifiers>
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <TrimMode>full</TrimMode>
